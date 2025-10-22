@@ -38,12 +38,15 @@ const ExperienceSection = ({ visibleSections }) => {
       company: 'Diaaland IT',
       period: 'Sep 2023 - Jul 2024',
       description:
-        'Developed a comprehensive recruitment web application with AI-powered recommendation system. Worked with modern technologies including Spring Boot, React/Next.js, and PostgreSQL.',
+        'Developed a comprehensive recruitment web application with AI-powered recommendation system for Diaaland IT recruitment company. Built with microservices architecture using Spring Boot, React/Next.js, FastAPI, and PostgreSQL.',
       achievements: [
-        'Built AI recommendation system for job matching',
-        'Implemented secure authentication with JWT',
-        'Designed responsive UI with React and Next.js',
-        'Integrated email services with SpringMail'
+        'Developed AI recommendation system using FastAPI for intelligent job-candidate matching',
+        'Implemented microservices architecture with Spring Cloud for scalability',
+        'Built secure authentication system using Spring Security and JWT',
+        'Designed responsive frontend with React and Next.js',
+        'Integrated email notification system with Spring Mail',
+        'Utilized DataFaker for testing and Docker for containerization',
+        'Managed project workflow with Trello and version control with GitHub'
       ],
       periode: 9
     }

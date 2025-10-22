@@ -32,11 +32,13 @@ const LanguageCard = ({ color, language, level, delay = 0 }) => (
 );
 
 const SkillsSection = ({ visibleSections }) => {
-  const skills = {
-    'Frontend': ['React', 'Next.js', 'JavaScript', 'HTML/CSS', 'Tailwind', 'Angular'],
-    'Backend': ['Java', 'Spring Boot', 'Express.js', 'FastAPI', 'Python', 'PHP'],
-    'Database': ['PostgreSQL', 'MySQL', 'SQL'],
-    'Tools & Others': ['Git', 'GitHub', 'JWT', 'Blockchain', 'Solidity', 'Linux/Windows']
+const skills = {
+    'Frontend': ['React', 'Next.js', 'Angular', 'JavaScript', 'HTML/CSS', 'Tailwind CSS'],
+    'Backend': ['Java Spring Boot', 'Spring Cloud', 'Spring Security', 'Express.js', 'FastAPI', 'Python', 'C/C++'],
+    'Database & Cloud': ['PostgreSQL', 'MySQL', 'SQL', 'VPS Deployment', 'DataJPA'],
+    'Blockchain & Web3': ['Solidity', 'Hardhat', 'Ethers.js', 'MetaMask', 'Ganache', 'ERC-20 Tokens'],
+    'DevOps & Tools': ['Git/GitHub', 'Docker', 'GitHub Actions', 'Microservices', 'JWT', 'Trello'],
+    'Additional Skills': ['OAuth2', 'WebSockets', 'REST APIs', 'Stripe.js', 'Spring Mail', 'Linux/Windows']
   };
 
   const languages = [

@@ -53,59 +53,61 @@ const ProjectCard = ({ project, index }) => (
 
 // Projects Section Component
 const ProjectsSection = ({ visibleSections }) => {
-  const projects = [
-  {
-    title: 'AI Recruitment Web Application',
-    description: 'Full-stack recruitment platform with AI recommendation system built for Diaaland company',
-    tech: ['Spring Boot', 'React', 'Next.js', 'PostgreSQL', 'FastAPI'],
-    type: 'Internship Project',
-    duration: '9 months (2023-2024)',
-    featured: true
-  },
-  {
-    title: 'DimaRun Sports Platform',
-    description: 'Web application for running sports services with user authentication and VPS deployment',
-    tech: ['React', 'Express', 'PostgreSQL', 'JWT', 'Tailwind'],
-    type: 'Full Stack',
-    link: 'https://dimarun.com/en',
-    featured: true
-  },
+const projects = [
     {
-    title: 'CarbonTrack - Blockchain Carbon Credit DApp',
-    description: 'Blockchain-based platform for carbon credit tokenization and tracking, developed during internship at Mchain',
-    tech: ['React', 'Next.js', 'Solidity', 'Ethers.js', 'Hardhat', 'IPFS', 'MetaMask'],
-    type: 'Blockchain',
-    duration: '1.5 months (Aug - Sep 2025)',
-    featured: true
-  },
-  {
-    title: 'Web3 E-commerce DApp',
-    description: 'Decentralized e-commerce application with blockchain integration and cryptocurrency payments',
-    tech: ['React', 'Hardhat', 'Solidity', 'Ethers.js', 'IPFS', 'MetaMask'],
-    type: 'Blockchain',
-    link: 'https://blockchain-store.netlify.app/',
-    featured: true
-  },
+      title: 'CarbonTrack - Carbon Credit Tokenization Platform',
+      description: 'Blockchain-based DApp for tokenizing and trading carbon credits with ERC-20 smart contracts, marketplace features, and portfolio tracking',
+      tech: ['React', 'Next.js', 'Solidity', 'Hardhat', 'Ethers.js', 'Express.js', 'MetaMask'],
+      type: 'Blockchain DApp',
+      duration: 'Aug - Sep 2025 (Mchain Internship)',
+      featured: true
+    },
     {
-    title: 'EXNOV Company Website',
-    description: 'Professional company profile website with modern design and responsive layout',
-    tech: ['HTML/CSS', 'JavaScript'],
-    type: 'Web Development',
-    link: 'https://exnov.ma/'
-  },
-  {
-    title: 'Civil Engineering Training Platform',
-    description: 'Educational web application with payment integration for civil engineering courses',
-    tech: ['React', 'Express', 'PostgreSQL', 'Stripe.js', 'Tailwind'],
-    type: 'E-learning'
-  },
+      title: 'AI-Powered Recruitment Platform',
+      description: 'Full-stack recruitment application with AI recommendation system, microservices architecture, and secure authentication',
+      tech: ['Spring Boot', 'React', 'Next.js', 'PostgreSQL', 'FastAPI', 'Docker', 'JWT'],
+      type: 'Enterprise Application',
+      duration: 'Sep 2023 - Jul 2024 (Diaaland IT)',
+      featured: true
+    },
+    {
+      title: 'DimaRun - Running Sports Platform',
+      description: 'Comprehensive sports services platform with real-time features, OAuth2 authentication, and VPS deployment',
+      tech: ['React', 'Express.js', 'PostgreSQL', 'OAuth2', 'WebSockets', 'Tailwind CSS'],
+      type: 'Full Stack Web App',
+      link: 'https://dimarun.com',
+      featured: true
+    },
+    {
+      title: 'Web3 E-commerce Store',
+      description: 'Decentralized marketplace with cryptocurrency payments, MetaMask integration, and smart contract product management',
+      tech: ['React', 'Hardhat', 'Solidity', 'Ethers.js', 'Ganache', 'IPFS', 'Tailwind CSS'],
+      type: 'Blockchain DApp',
+      link: 'https://blockchain-store-elbarae.vercel.app',
+      featured: true
+    },
+    {
+      title: 'Civil Engineering Training Platform',
+      description: 'E-learning platform with integrated payment processing and course management system',
+      tech: ['React', 'Express.js', 'PostgreSQL', 'Stripe.js', 'JWT', 'Tailwind CSS'],
+      type: 'E-learning',
+      link: 'https://civil-formations.vercel.app'
+    },
+    {
+      title: 'EXNOV Company Website',
+      description: 'Professional corporate website with modern design and responsive layout',
+      tech: ['HTML/CSS', 'JavaScript', 'Responsive Design'],
+      type: 'Corporate Website',
+      link: 'https://exnov.ma'
+    }
+  ];
   // {
   //   title: 'OLAS Library Management System',
   //   description: 'Desktop application for library inventory management with intuitive user interface',
   //   tech: ['Java Swing', 'MySQL'],
   //   type: 'Desktop Application'
   // }
-]
+//]
 
   return (
     <section id="projects" className={`py-20 px-4 bg-white/50 transition-all duration-1000 ${visibleSections.has('projects') ? 'animate-fade-in-up' : 'opacity-0'}`}>

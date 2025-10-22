@@ -40,7 +40,7 @@ const AboutSection = ({ visibleSections }) => {
                 <div className="text-sm text-gray-600">Projects</div>
               </div>
               <div className="p-4">
-                <div className="text-2xl font-bold text-cyan-600">9</div>
+                <div className="text-2xl font-bold text-cyan-600">10+</div>
                 <div className="text-sm text-gray-600">Months Experience</div>
               </div>
               <div className="p-4">
