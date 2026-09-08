@@ -23,10 +23,9 @@ const HeroSection = ({ scrollToSection }) => {
         <p className="text-xl md:text-2xl text-gray-600 mb-6 animate-slide-up-delayed">
           Full Stack Web Developer & Software Engineer
         </p>
-        <p className="text-lg text-gray-500 mb-10 max-w-2xl mx-auto leading-relaxed animate-fade-in-delayed">
-          Passionate developer ready to launch my career in IT. Experienced in Java, JavaScript, Python, and modern web technologies. 
-          Fast learner focused on creating innovative and user-friendly applications.
-        </p>
+<p className="text-lg text-gray-500 mb-10 max-w-2xl mx-auto leading-relaxed animate-fade-in-delayed">
+  Recent software engineering graduate with experience in Java, Node.js, React, and Python. Built and deployed real-world applications, including a radiology information system at Mohammed VI University Hospital. Passionate about AI delivery systems and DevOps.
+</p>
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in-slow">
           <button 

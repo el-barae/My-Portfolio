@@ -88,7 +88,7 @@ const ContactInfo = () => {
     {
       icon: Phone,
       title: "Phone",
-      value: "+212 6 51 58 79 22",
+      value: "+212 651587922",
       color: "cyan"
     },
     {
@@ -168,7 +168,7 @@ const ContactSection = ({ visibleSections, contactForm, setContactForm, handleCo
                 </a>
 
               <a
-                href="/ElBaraeAKACHAR-CV.pdf"
+                href="/El_Barae_AKACHAR_CV.pdf"
                 download 
                 className="px-8 py-4 bg-gradient-to-r from-blue-500 to-cyan-500 text-white rounded-xl font-semibold hover:shadow-2xl hover:shadow-blue-500/25 transition-all duration-500 flex items-center hover:scale-105 hover:-translate-y-1 group"
                 >

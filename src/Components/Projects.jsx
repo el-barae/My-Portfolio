@@ -55,50 +55,48 @@ const ProjectCard = ({ project, index }) => (
 const ProjectsSection = ({ visibleSections }) => {
 const projects = [
     {
-      title: 'CarbonTrack - Carbon Credit Tokenization Platform',
-      description: 'Blockchain-based DApp for tokenizing and trading carbon credits with ERC-20 smart contracts, marketplace features, and portfolio tracking',
-      tech: ['React', 'Next.js', 'Solidity', 'Hardhat', 'Ethers.js', 'Express.js', 'MetaMask'],
+      title: 'MedlQ – Medical Study Platform',
+      description: 'Quiz platform with course organization, tutoring, and an AI assistant using RAG (Retrieval-Augmented Generation) on AWS.',
+      tech: ['Spring Boot', 'Angular', 'PostgreSQL', 'pgvector', 'AWS S3', 'Elastic Beanstalk', 'Redis', 'Amazon Bedrock'],
+      type: 'AI Web App',
+      featured: true
+    },
+    {
+      title: 'SAHTY RIS – Radiology Information System',
+      description: 'Full-featured RIS with DICOM/PACS integration, deployed at Mohammed VI University Hospital.',
+      tech: ['Spring Boot', 'Vaadin Flow', 'PostgreSQL', 'DICOM', 'dcm4chee', 'OHIF Viewer', 'WebSockets', 'Docker'],
+      type: 'Healthcare Application',
+      featured: true
+    },
+    {
+      title: 'CarbonTrack – Carbon Credit Tokenization',
+      description: 'Blockchain DApp for tokenizing and trading carbon credits (ERC-20) with smart contracts and MetaMask integration.',
+      tech: ['React', 'Solidity', 'Hardhat', 'Ethers.js', 'Express.js', 'MetaMask'],
       type: 'Blockchain DApp',
-      duration: 'Aug - Sep 2025 (Mchain Internship)',
+      duration: 'Aug - Sep 2025 (Mchain)',
       featured: true
     },
     {
       title: 'AI-Powered Recruitment Platform',
-      description: 'Full-stack recruitment application with AI recommendation system, microservices architecture, and secure authentication',
-      tech: ['Spring Boot', 'React', 'Next.js', 'PostgreSQL', 'FastAPI', 'Docker', 'JWT'],
+      description: 'Recruitment web app with AI recommendations, microservices, Kafka, and CI/CD.',
+      tech: ['Spring Boot', 'React', 'FastAPI', 'PostgreSQL', 'Kafka', 'Docker', 'GitLab CI/CD'],
       type: 'Enterprise Application',
-      duration: 'Sep 2023 - Jul 2024 (Diaaland IT)',
+      duration: 'Sep 2023 - Jul 2024 (Diaaland)',
       featured: true
     },
     {
-      title: 'DimaRun - Running Sports Platform',
-      description: 'Comprehensive sports services platform with real-time features, OAuth2 authentication, and VPS deployment',
-      tech: ['React', 'Express.js', 'PostgreSQL', 'OAuth2', 'WebSockets', 'Tailwind CSS'],
+      title: 'DimaRun – Running Sports Platform',
+      description: 'Sports event services with real-time updates, OAuth2, and VPS deployment.',
+      tech: ['React', 'Express.js', 'PostgreSQL', 'OAuth2', 'WebSockets', 'Nginx', 'GitHub Actions'],
       type: 'Full Stack Web App',
-      link: 'https://dimarun.com',
-      featured: true
-    },
-    {
-      title: 'Web3 E-commerce Store',
-      description: 'Decentralized marketplace with cryptocurrency payments, MetaMask integration, and smart contract product management',
-      tech: ['React', 'Hardhat', 'Solidity', 'Ethers.js', 'Ganache', 'IPFS', 'Tailwind CSS'],
-      type: 'Blockchain DApp',
-      link: 'https://blockchain-store-elbarae.vercel.app',
-      featured: true
+      link: 'https://dimarun.com'
     },
     {
       title: 'Civil Engineering Training Platform',
-      description: 'E-learning platform with integrated payment processing and course management system',
+      description: 'E-learning platform with Stripe payments and secure authentication.',
       tech: ['React', 'Express.js', 'PostgreSQL', 'Stripe.js', 'JWT', 'Tailwind CSS'],
       type: 'E-learning',
       link: 'https://civil-formations.vercel.app'
-    },
-    {
-      title: 'EXNOV Company Website',
-      description: 'Professional corporate website with modern design and responsive layout',
-      tech: ['HTML/CSS', 'JavaScript', 'Responsive Design'],
-      type: 'Corporate Website',
-      link: 'https://exnov.ma'
     }
   ];
   // {

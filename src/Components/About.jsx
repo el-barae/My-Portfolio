@@ -10,15 +10,13 @@ const AboutSection = ({ visibleSections }) => {
         
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6 animate-slide-in-left">
-            <p className="text-lg text-gray-600 leading-relaxed">
-              I'm a passionate developer from Tétouan, Morocco, currently pursuing my Master's in Computer Engineering. 
-              My journey in technology has been driven by curiosity and a desire to create solutions that make a difference.
-            </p>
-            <p className="text-lg text-gray-600 leading-relaxed">
-              With experience in full-stack development, I specialize in building scalable web applications using modern 
-              technologies like React, Spring Boot, and various databases. I'm particularly interested in AI integration 
-              and blockchain technology.
-            </p>
+<p className="text-lg text-gray-600 leading-relaxed">
+  I'm a passionate software engineer from Tétouan, Morocco, recently graduated with a Master's in Computer Engineering. 
+  My journey in technology has been driven by curiosity and a desire to create solutions that make a difference.
+</p>
+<p className="text-lg text-gray-600 leading-relaxed">
+  I have experience in full-stack development, including building and deploying real-world applications such as a radiology information system at Mohammed VI University Hospital. I specialize in Java, Node.js, React, and Python, with a strong interest in AI delivery systems and DevOps.
+</p>
             
             <div className="grid grid-cols-2 gap-4 mb-8">
               <div className="bg-blue-50 p-6 rounded-xl border border-blue-100 hover:shadow-lg transition-all duration-300 hover:scale-105 group">
@@ -34,59 +32,68 @@ const AboutSection = ({ visibleSections }) => {
             </div>
 
             {/* Stats */}
-            <div className="grid grid-cols-3 gap-4 text-center">
-              <div className="p-4">
-                <div className="text-2xl font-bold text-blue-600">6+</div>
-                <div className="text-sm text-gray-600">Projects</div>
-              </div>
-              <div className="p-4">
-                <div className="text-2xl font-bold text-cyan-600">10+</div>
-                <div className="text-sm text-gray-600">Months Experience</div>
-              </div>
-              <div className="p-4">
-                <div className="text-2xl font-bold text-green-600">10+</div>
-                <div className="text-sm text-gray-600">Technologies</div>
-              </div>
-            </div>
+<div className="grid grid-cols-3 gap-4 text-center">
+  <div className="p-4">
+    <div className="text-2xl font-bold text-blue-600">8+</div>
+    <div className="text-sm text-gray-600">Projects</div>
+  </div>
+  <div className="p-4">
+    <div className="text-2xl font-bold text-cyan-600">15+</div>
+    <div className="text-sm text-gray-600">Months Experience</div>
+  </div>
+  <div className="p-4">
+    <div className="text-2xl font-bold text-green-600">20+</div>
+    <div className="text-sm text-gray-600">Technologies</div>
+  </div>
+</div>
           </div>
 
           <div className="space-y-6 animate-slide-in-right">
             <h3 className="text-2xl font-semibold mb-6 text-gray-800">Education</h3>
             
-            <div className="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
-              <div className="flex items-center mb-3">
-                <Calendar className="text-blue-500 mr-2 group-hover:animate-pulse" size={18} />
-                <span className="text-blue-600 font-semibold">2025</span>
-              </div>
-              <h4 className="font-semibold text-gray-800 mb-1">Master's in Computer Engineering</h4>
-              <p className="text-gray-600">Faculty of Sciences - Tétouan</p>
-            </div>
+<div className="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
+  <div className="flex items-center mb-3">
+    <Calendar className="text-blue-500 mr-2 group-hover:animate-pulse" size={18} />
+    <span className="text-blue-600 font-semibold">2024 - 2026</span>
+  </div>
+  <h4 className="font-semibold text-gray-800 mb-1">Master's in Computer Engineering</h4>
+  <p className="text-gray-600">Faculty of Sciences - Tétouan (GPA: 15.73/20)</p>
+</div>
 
-            <div className="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
-              <div className="flex items-center mb-3">
-                <Calendar className="text-cyan-500 mr-2 group-hover:animate-pulse" size={18} />
-                <span className="text-cyan-600 font-semibold">2024</span>
-              </div>
-              <h4 className="font-semibold text-gray-800 mb-1">Bachelor's in Mathematical and Computer Sciences</h4>
-              <p className="text-gray-600">Faculty of Sciences - Tétouan</p>
-            </div>
+<div className="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
+  <div className="flex items-center mb-3">
+    <Calendar className="text-cyan-500 mr-2 group-hover:animate-pulse" size={18} />
+    <span className="text-cyan-600 font-semibold">2020 - 2024</span>
+  </div>
+  <h4 className="font-semibold text-gray-800 mb-1">Bachelor's in Mathematical and Computer Sciences</h4>
+  <p className="text-gray-600">Faculty of Sciences - Tétouan</p>
+</div>
 
-            <div className="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
-              <div className="flex items-center mb-3">
-                <Award className="text-green-500 mr-2 group-hover:animate-pulse" size={18} />
-                <span className="text-green-600 font-semibold">Certificate</span>
-              </div>
-              <h4 className="font-semibold text-gray-800 mb-1">Introduction to Cybersecurity</h4>
-              <div className='flex place-content-between'>
-                  <p className="text-gray-600">CISCO</p>
-                    <a
-                    href="/ElBaraeAKACHAR_CertificateCybersecurity.pdf"
-                    download 
-                    className="px-2 py-2 bg-gradient-to-r from-blue-500 to-cyan-500 text-white rounded-xl font-semibold hover:shadow-2xl hover:shadow-blue-500/25 transition-all duration-500 flex items-center hover:scale-105 hover:-translate-y-1 group"
-                    >
-                    <Download className=" group-hover:animate-bounce" size={20} /></a>
-                </div> 
-            </div>
+<div className="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
+  <div className="flex items-center mb-3">
+    <Award className="text-green-500 mr-2 group-hover:animate-pulse" size={18} />
+    <span className="text-green-600 font-semibold">Certificate</span>
+  </div>
+  <h4 className="font-semibold text-gray-800 mb-1">Introduction to Cybersecurity</h4>
+  <div className='flex place-content-between'>
+      <p className="text-gray-600">CISCO</p>
+        <a
+        href="/ElBaraeAKACHAR_CertificateCybersecurity.pdf"
+        download 
+        className="px-2 py-2 bg-gradient-to-r from-blue-500 to-cyan-500 text-white rounded-xl font-semibold hover:shadow-2xl hover:shadow-blue-500/25 transition-all duration-500 flex items-center hover:scale-105 hover:-translate-y-1 group"
+        >
+        <Download className=" group-hover:animate-bounce" size={20} /></a>
+    </div> 
+</div>
+
+<div className="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
+  <div className="flex items-center mb-3">
+    <Award className="text-yellow-500 mr-2 group-hover:animate-pulse" size={18} />
+    <span className="text-yellow-600 font-semibold">Certificate</span>
+  </div>
+  <h4 className="font-semibold text-gray-800 mb-1">Scrum Fundamentals Certified</h4>
+  <p className="text-gray-600">SCRUMstudy</p>
+</div>
           </div>
         </div>
       </div>

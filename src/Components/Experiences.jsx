@@ -19,34 +19,46 @@ const TestimonialCard = ({ testimonial, index }) => (
 const ExperienceSection = ({ visibleSections }) => {
   const experience = [
     {
-      role: 'Full Stack Blockchain Developer Intern',
-      company: 'Mchain',
+      role: 'Software Developer',
+      company: 'Fekra Systems – Rabat, Morocco',
+      period: 'Jan 2026 - Jun 2026',
+      description:
+        'Designed and developed SAHTY RIS (Radiology Information System) with DICOM/PACS integration, deployed at Mohammed VI University Hospital - Rabat.',
+      achievements: [
+        'Built full-stack RIS using Spring Boot, Vaadin Flow, and PostgreSQL',
+        'Integrated DICOM/PACS using dcm4chee and OHIF Viewer',
+        'Implemented WebSockets for real-time updates',
+        'Deployed application to hospital production environment using Docker',
+        'Collaborated with radiologists to refine workflow and user experience'
+      ],
+      periode: 5
+    },
+    {
+      role: 'Blockchain Developer',
+      company: 'Mchain – Rabat, Morocco',
       period: 'Aug 2025 - Sep 2025',
       description:
-        'Contributed to the design and implementation of a blockchain-based platform for carbon credit tokenization (CarbonTrack). Worked with smart contracts (Solidity), React/Next.js frontend, and Ethereum testnets (Sepolia).',
+        'Created CarbonTrack, a blockchain platform for tokenizing carbon credits (ERC-20). Developed smart contracts and a React DApp with MetaMask integration.',
       achievements: [
-        'Developed and deployed smart contracts (ERC20-based) for carbon credit tokenization',
-        'Implemented marketplace features for creating, buying, and cancelling tokenized carbon credit listings',
-        'Built a user-friendly dashboard with React/Next.js for portfolio tracking and transactions',
-        'Integrated wallet connection and message signing for authentication',
-        'Designed carbon footprint calculator using blockchain data'
+        'Developed and deployed ERC-20 smart contracts for carbon credit tokenization',
+        'Built marketplace features for creating, buying, and cancelling tokenized credits',
+        'Designed a React/Next.js dashboard for portfolio tracking',
+        'Integrated MetaMask wallet connection and message signing'
       ],
       periode: 1.5
     },
     {
-      role: 'Full Stack Developer Intern',
-      company: 'Diaaland IT',
+      role: 'Software Developer',
+      company: 'Diaaland – Tétouan, Morocco',
       period: 'Sep 2023 - Jul 2024',
       description:
-        'Developed a comprehensive recruitment web application with AI-powered recommendation system for Diaaland IT recruitment company. Built with microservices architecture using Spring Boot, React/Next.js, FastAPI, and PostgreSQL.',
+        'Developed an AI-powered recruitment web application with microservices architecture, JWT security, and CI/CD pipelines.',
       achievements: [
-        'Developed AI recommendation system using FastAPI for intelligent job-candidate matching',
-        'Implemented microservices architecture with Spring Cloud for scalability',
-        'Built secure authentication system using Spring Security and JWT',
-        'Designed responsive frontend with React and Next.js',
-        'Integrated email notification system with Spring Mail',
-        'Utilized DataFaker for testing and Docker for containerization',
-        'Managed project workflow with Trello and version control with GitHub'
+        'Built AI recommendation system with FastAPI and HuggingFace',
+        'Implemented microservices with Spring Boot and Kafka',
+        'Secured app with Spring Security and JWT',
+        'Set up CI/CD using GitLab CI/CD and Docker',
+        'Developed React frontend with Nginx reverse proxy'
       ],
       periode: 9
     }

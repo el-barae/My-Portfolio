@@ -33,12 +33,12 @@ const LanguageCard = ({ color, language, level, delay = 0 }) => (
 
 const SkillsSection = ({ visibleSections }) => {
 const skills = {
-    'Frontend': ['React', 'Next.js', 'Angular', 'JavaScript', 'HTML/CSS', 'Tailwind CSS'],
-    'Backend': ['Java Spring Boot', 'Spring Cloud', 'Spring Security', 'Express.js', 'FastAPI', 'Python', 'C/C++'],
-    'Database & Cloud': ['PostgreSQL', 'MySQL', 'SQL', 'VPS Deployment', 'DataJPA'],
-    'Blockchain & Web3': ['Solidity', 'Hardhat', 'Ethers.js', 'MetaMask', 'Ganache', 'ERC-20 Tokens'],
-    'DevOps & Tools': ['Git/GitHub', 'Docker', 'GitHub Actions', 'Microservices', 'JWT', 'Trello'],
-    'Additional Skills': ['OAuth2', 'WebSockets', 'REST APIs', 'Stripe.js', 'Spring Mail', 'Linux/Windows']
+    'Frontend': ['React', 'Angular', 'Vaadin Flow', 'JavaScript', 'HTML/CSS', 'Tailwind CSS'],
+    'Backend': ['Java (Spring Boot, Spring MVC, Spring Security)', 'Python (FastAPI)', 'Node.js (Express.js)', '.NET Core', 'JPA/Hibernate'],
+    'Database & Cloud': ['PostgreSQL', 'MySQL', 'MongoDB', 'AWS (S3, EC2, Elastic Beanstalk)', 'Redis'],
+    'Blockchain & Web3': ['Solidity', 'Hardhat', 'Ethers.js', 'MetaMask', 'ERC-20 Tokens'],
+    'DevOps & Tools': ['Git/GitHub', 'Docker', 'GitLab CI/CD', 'Apache Kafka', 'Nginx', 'Terraform (AWS)'],
+    'Additional Skills': ['DICOM/PACS', 'WebSockets', 'REST APIs', 'Microservices', 'JWT', 'Agile/Scrum']
   };
 
   const languages = [
