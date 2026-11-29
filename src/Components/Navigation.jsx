@@ -1,68 +1,68 @@
-import  { useState } from 'react';
-import {  Menu, X } from 'lucide-react';
+import { useRef, useState } from 'react';
+import { ArrowUpRight, Menu, Moon, Sun, X } from 'lucide-react';
 
-// Navigation Component
-const Navigation = ({ activeSection, isScrolled, scrollToSection }) => {
+export const navigationItems = [
+  { id: 'about', label: 'About' },
+  { id: 'projects', label: 'Projects' },
+  { id: 'experience', label: 'Experience' },
+  { id: 'skills', label: 'Skills' },
+  { id: 'contact', label: 'Contact' }
+];
+
+export default function Navigation({ activeSection, theme, onToggleTheme }) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const menuToggle = useRef(null);
+  const isDark = theme === 'dark';
 
-  const navItems = ['home', 'about', 'skills', 'projects', 'experience', 'contact'];
+  const closeOnEscape = (event) => {
+    if (event.key === 'Escape' && isMenuOpen) {
+      setIsMenuOpen(false);
+      menuToggle.current?.focus();
+    }
+  };
 
   return (
-    <nav className={`fixed top-0 w-full z-50 transition-all duration-500 ${isScrolled ? 'bg-white/90 backdrop-blur-md shadow-xl border-b border-gray-200/50' : 'bg-transparent'}`}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center py-4">
-          <div className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent animate-pulse cursor-pointer"
-               onClick={() => scrollToSection('home')}>
-            El Barae
-          </div>
-          
-          {/* Desktop Menu */}
-          <div className="hidden md:flex space-x-8">
-            {navItems.map((item) => (
-              <button
-                key={item}
-                onClick={() => scrollToSection(item)}
-                className={`capitalize hover:text-blue-600 transition-all duration-300 hover:scale-110 relative ${
-                  activeSection === item ? 'text-blue-600 font-semibold' : 'text-gray-700'
-                }`}
-              >
-                {item}
-                {activeSection === item && (
-                  <span className="absolute -bottom-1 left-0 w-full h-0.5 bg-gradient-to-r from-blue-600 to-cyan-600 animate-expand"></span>
-                )}
-              </button>
-            ))}
-          </div>
-
-          {/* Mobile Menu Button */}
-          <button
-            className="md:hidden p-2 hover:bg-gray-100 rounded-lg transition-colors"
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
-          >
-            {isMenuOpen ? <X /> : <Menu />}
-          </button>
+    <header className="site-header" onKeyDown={closeOnEscape}>
+      <nav className="page-frame site-nav" aria-label="Main navigation">
+        <a className="site-brand" href="#home" onClick={() => setIsMenuOpen(false)}>
+          <span className="gradient-text">El Barae</span>
+        </a>
+        <button
+          ref={menuToggle}
+          className="menu-toggle icon-button"
+          type="button"
+          aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+          aria-expanded={isMenuOpen}
+          aria-controls="navigation-links"
+          onClick={() => setIsMenuOpen(!isMenuOpen)}
+        >
+          {isMenuOpen ? <X size={22} /> : <Menu size={22} />}
+        </button>
+        <div id="navigation-links" className={`nav-links${isMenuOpen ? ' is-open' : ''}`}>
+          {navigationItems.map(({ id, label }) => (
+            <a
+              key={id}
+              className={id === 'contact' ? 'nav-contact' : 'nav-link'}
+              href={`#${id}`}
+              aria-current={activeSection === id ? 'location' : undefined}
+              onClick={() => setIsMenuOpen(false)}
+            >
+              {label}
+              {id === 'contact' && <ArrowUpRight size={15} aria-hidden="true" />}
+            </a>
+          ))}
         </div>
-
-        {/* Mobile Menu */}
-        {isMenuOpen && (
-          <div className="md:hidden bg-white/95 backdrop-blur-md rounded-lg mb-4 p-4 shadow-lg border border-gray-200/50 animate-slide-down">
-            {navItems.map((item) => (
-              <button
-                key={item}
-                onClick={() => {
-                  scrollToSection(item);
-                  setIsMenuOpen(false);
-                }}
-                className="block w-full text-left py-3 capitalize hover:text-blue-600 transition-colors hover:translate-x-2"
-              >
-                {item}
-              </button>
-            ))}
-          </div>
-        )}
-      </div>
-    </nav>
+        <button
+          className="theme-toggle icon-button"
+          type="button"
+          aria-label="Dark mode"
+          aria-pressed={isDark}
+          title={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+          onClick={onToggleTheme}
+        >
+          {isDark ? <Sun size={20} aria-hidden="true" /> : <Moon size={20} aria-hidden="true" />}
+        </button>
+      </nav>
+    </header>
   );
-};
-
-export default Navigation;
+}

@@ -4,7 +4,22 @@
     <meta charset="utf-8" />
     <link rel="icon" href="./code.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#3B82F6" />
+    <meta name="theme-color" content="#eff6ff" />
+    <script>
+      (() => {
+        let savedTheme;
+        try {
+          savedTheme = localStorage.getItem('portfolio-theme');
+        } catch {
+          // Follow the system if storage is unavailable.
+        }
+        const theme = savedTheme === 'dark' || savedTheme === 'light'
+          ? savedTheme
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+        if (theme === 'dark') document.querySelector('meta[name="theme-color"]').content = '#111f34';
+      })();
+    </script>
     
     <!-- Primary Meta Tags -->
     <meta name="title" content="El Barae AKACHAR - Full Stack Web Developer & Software Engineer" />
