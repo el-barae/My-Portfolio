@@ -8,7 +8,7 @@ const ProjectCard = ({ project, index }) => (
     {/* Hover overlay */}
     <div className="absolute inset-0 bg-gradient-to-br from-blue-500/5 to-cyan-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
     
-    <div className="p-6 relative">
+    <div className={`p-6 relative ${project.featured ? 'pt-9' : ''}`}>
       {project.featured && (
         <div className="absolute top-0 right-0 bg-gradient-to-l from-blue-500 to-cyan-500 text-white px-3 py-1 text-xs rounded-bl-lg animate-pulse">
           Featured
@@ -20,7 +20,7 @@ const ProjectCard = ({ project, index }) => (
           {project.type}
         </span>
           {project.link && (
-        <a href={project.link} target="_blank" rel="noopener noreferrer">
+        <a href={project.link} target="_blank" rel="noopener noreferrer" aria-label={project.linkLabel || `Open ${project.title}`}>
             <ExternalLink className="text-gray-400 group-hover:text-blue-500 transition-all duration-300 group-hover:scale-110 cursor-pointer" size={20} />
         </a>
          )}
@@ -53,17 +53,34 @@ const ProjectCard = ({ project, index }) => (
 
 // Projects Section Component
 const ProjectsSection = ({ visibleSections }) => {
-const projects = [
+  const projects = [
     {
-      title: 'MedlQ – Medical Study Platform',
-      description: 'Quiz platform with course organization, tutoring, and an AI assistant using RAG (Retrieval-Augmented Generation) on AWS.',
-      tech: ['Spring Boot', 'Angular', 'PostgreSQL', 'pgvector', 'AWS S3', 'Elastic Beanstalk', 'Redis', 'Amazon Bedrock'],
+      title: 'MedIQ – Medical Study Platform',
+      description: 'Full-stack learning platform for medical students with collaborative study tools and a RAG tutor. The tutor uses MCP to retrieve biomedical articles from PubMed in real time. The platform runs on AWS.',
+      tech: ['Spring Boot', 'Spring AI', 'Angular', 'PostgreSQL', 'pgvector', 'Redis', 'MCP', 'Amazon S3', 'Elastic Beanstalk', 'Amazon Bedrock'],
       type: 'AI Web App',
+      link: 'https://mediq.fwh.is',
       featured: true
     },
     {
+      title: 'Video Analysis & Facial Recognition',
+      description: 'Low-latency desktop application for real-time facial recognition and pedestrian tracking. It supports biometric enrollment, MTCNN face alignment, and FaceNet feature extraction.',
+      tech: ['Python', 'PyQt5', 'OpenCV', 'PyTorch', 'FaceNet', 'MTCNN', 'SQLite'],
+      type: 'Computer Vision',
+      link: 'https://github.com/el-barae/face-recognization-app',
+      linkLabel: 'View Video Analysis & Facial Recognition on GitHub'
+    },
+    {
+      title: 'Big Data Climate Analysis',
+      description: 'Distributed pipeline for processing climate datasets from 1994 to 2015. MapReduce jobs on an HDFS cluster aggregate data by geographic area and detect anomalies.',
+      tech: ['Java', 'Hadoop', 'HDFS', 'MapReduce'],
+      type: 'Big Data',
+      link: 'https://github.com/el-barae/hadoop-climate-analysis',
+      linkLabel: 'View Big Data Climate Analysis on GitHub'
+    },
+    {
       title: 'SAHTY RIS – Radiology Information System',
-      description: 'Full-featured RIS with DICOM/PACS integration, deployed at Mohammed VI University Hospital.',
+      description: 'Full-featured RIS with DICOM/PACS integration, deployed at Mohammed VI International University Hospital in Rabat.',
       tech: ['Spring Boot', 'Vaadin Flow', 'PostgreSQL', 'DICOM', 'dcm4chee', 'OHIF Viewer', 'WebSockets', 'Docker'],
       type: 'Healthcare Application',
       featured: true
@@ -73,7 +90,7 @@ const projects = [
       description: 'Blockchain DApp for tokenizing and trading carbon credits (ERC-20) with smart contracts and MetaMask integration.',
       tech: ['React', 'Solidity', 'Hardhat', 'Ethers.js', 'Express.js', 'MetaMask'],
       type: 'Blockchain DApp',
-      duration: 'Aug - Sep 2025 (Mchain)',
+      duration: 'Aug – Oct 2025 (Mchain)',
       featured: true
     },
     {
@@ -85,9 +102,9 @@ const projects = [
       featured: true
     },
     {
-      title: 'DimaRun – Running Sports Platform',
-      description: 'Sports event services with real-time updates, OAuth2, and VPS deployment.',
-      tech: ['React', 'Express.js', 'PostgreSQL', 'OAuth2', 'WebSockets', 'Nginx', 'GitHub Actions'],
+      title: 'DimaRun – Running Content & Coaching',
+      description: 'VPS-hosted platform for publishing running articles, sharing training plans, and helping coaches track their clients’ progress.',
+      tech: ['React', 'Express.js', 'PostgreSQL', 'Tailwind CSS', 'OAuth2', 'WebSockets', 'Nginx', 'GitHub Actions'],
       type: 'Full Stack Web App',
       link: 'https://dimarun.com'
     },
@@ -99,13 +116,6 @@ const projects = [
       link: 'https://civil-formations.vercel.app'
     }
   ];
-  // {
-  //   title: 'OLAS Library Management System',
-  //   description: 'Desktop application for library inventory management with intuitive user interface',
-  //   tech: ['Java Swing', 'MySQL'],
-  //   type: 'Desktop Application'
-  // }
-//]
 
   return (
     <section id="projects" className={`py-20 px-4 bg-white/50 transition-all duration-1000 ${visibleSections.has('projects') ? 'animate-fade-in-up' : 'opacity-0'}`}>
@@ -116,7 +126,7 @@ const projects = [
         
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
-            <ProjectCard key={index} project={project} index={index} />
+            <ProjectCard key={project.title} project={project} index={index} />
           ))}
         </div>
       </div>

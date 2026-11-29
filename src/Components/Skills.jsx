@@ -32,19 +32,21 @@ const LanguageCard = ({ color, language, level, delay = 0 }) => (
 );
 
 const SkillsSection = ({ visibleSections }) => {
-const skills = {
-    'Frontend': ['React', 'Angular', 'Vaadin Flow', 'JavaScript', 'HTML/CSS', 'Tailwind CSS'],
-    'Backend': ['Java (Spring Boot, Spring MVC, Spring Security)', 'Python (FastAPI)', 'Node.js (Express.js)', '.NET Core', 'JPA/Hibernate'],
-    'Database & Cloud': ['PostgreSQL', 'MySQL', 'MongoDB', 'AWS (S3, EC2, Elastic Beanstalk)', 'Redis'],
-    'Blockchain & Web3': ['Solidity', 'Hardhat', 'Ethers.js', 'MetaMask', 'ERC-20 Tokens'],
-    'DevOps & Tools': ['Git/GitHub', 'Docker', 'GitLab CI/CD', 'Apache Kafka', 'Nginx', 'Terraform (AWS)'],
-    'Additional Skills': ['DICOM/PACS', 'WebSockets', 'REST APIs', 'Microservices', 'JWT', 'Agile/Scrum']
+  const skills = {
+    'Programming Languages': ['C/C++', 'Python', 'Java', 'JavaScript', 'SQL', 'C#', 'Solidity', 'HTML/CSS'],
+    'Frontend': ['React', 'Angular', 'Next.js', 'Vaadin Flow', 'Tailwind CSS'],
+    'Backend': ['Spring Boot, Spring MVC, Spring Security', 'Java EE (JEE)', 'Node.js and Express.js', 'FastAPI', '.NET Core', 'JPA/Hibernate', 'REST APIs', 'Microservices', 'JWT', 'Kafka', 'WebSockets'],
+    'Data & Big Data': ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'pgvector', 'Hadoop', 'HDFS', 'MapReduce'],
+    'AI & Computer Vision': ['Spring AI', 'LangChain', 'RAG', 'MCP', 'Hugging Face', 'PyTorch', 'sentence-transformers', 'scikit-learn', 'pandas', 'OpenCV'],
+    'DevOps & Cloud': ['Git and GitHub', 'GitHub Actions', 'GitLab CI/CD', 'Make/CMake', 'Docker', 'Terraform', 'AWS (EC2, S3, IAM, Elastic Beanstalk, Bedrock)', 'Google Cloud', 'Nginx'],
+    'Healthcare & Methods': ['DICOM', 'PACS', 'RIS', 'dcm4chee', 'OHIF', 'Agile/Scrum'],
+    'Blockchain & Web3': ['Solidity', 'Hardhat', 'Ethers.js', 'MetaMask', 'ERC-20 Tokens']
   };
 
   const languages = [
     { color: 'from-green-400 to-green-500', language: 'Arabic', level: 'Native', delay: 0 },
-    { color: 'from-blue-400 to-blue-500', language: 'French', level: 'Fluent', delay: 0.2 },
-    { color: 'from-red-400 to-red-500', language: 'English', level: 'Proficient', delay: 0.4 }
+    { color: 'from-blue-400 to-blue-500', language: 'French', level: 'B2', delay: 0.2 },
+    { color: 'from-red-400 to-red-500', language: 'English', level: 'B2', delay: 0.4 }
   ];
 
   return (
@@ -62,7 +64,7 @@ const skills = {
 
         <div className="mt-20 text-center">
           <h3 className="text-2xl font-semibold mb-8 text-gray-800">Languages</h3>
-          <div className="flex justify-center space-x-12">
+          <div className="flex flex-wrap justify-center gap-6 sm:gap-12">
             {languages.map((lang, index) => (
               <LanguageCard key={index} {...lang} />
             ))}

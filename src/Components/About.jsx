@@ -10,14 +10,13 @@ const AboutSection = ({ visibleSections }) => {
         
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6 animate-slide-in-left">
-<p className="text-lg text-gray-600 leading-relaxed">
-  I'm a passionate software engineer from Tétouan, Morocco, recently graduated with a Master's in Computer Engineering. 
-  My journey in technology has been driven by curiosity and a desire to create solutions that make a difference.
-</p>
-<p className="text-lg text-gray-600 leading-relaxed">
-  I have experience in full-stack development, including building and deploying real-world applications such as a radiology information system at Mohammed VI University Hospital. I specialize in Java, Node.js, React, and Python, with a strong interest in AI delivery systems and DevOps.
-</p>
-            
+            <p className="text-lg text-gray-600 leading-relaxed">
+              I'm a software engineer from Tétouan, Morocco, with a Master's in Computer Engineering specializing in Software Engineering and Information Systems.
+            </p>
+            <p className="text-lg text-gray-600 leading-relaxed">
+              I build and deploy full-stack applications, from a radiology information system used in production to a workspace for invoicing and AI-assisted reporting. I work with Java, Node.js, React, and Python, with a focus on applied AI and DevOps.
+            </p>
+
             <div className="grid grid-cols-2 gap-4 mb-8">
               <div className="bg-blue-50 p-6 rounded-xl border border-blue-100 hover:shadow-lg transition-all duration-300 hover:scale-105 group">
                 <Code className="text-blue-500 mb-3 group-hover:animate-bounce" size={28} />
@@ -57,7 +56,11 @@ const AboutSection = ({ visibleSections }) => {
     <span className="text-blue-600 font-semibold">2024 - 2026</span>
   </div>
   <h4 className="font-semibold text-gray-800 mb-1">Master's in Computer Engineering</h4>
-  <p className="text-gray-600">Faculty of Sciences - Tétouan (GPA: 15.73/20)</p>
+  <p className="text-gray-600">Faculty of Sciences - Tétouan · Grade: 15.7/20</p>
+  <p className="text-gray-700 mt-2">Software Engineering and Information Systems</p>
+  <p className="text-sm text-gray-600 mt-2">
+    Key courses: Distributed Java and JEE Architectures, Software Engineering, Full-Stack Mobile Development, Data Warehousing and Business Intelligence, Advanced Databases, and Image Processing.
+  </p>
 </div>
 
 <div className="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
@@ -68,6 +71,17 @@ const AboutSection = ({ visibleSections }) => {
   <h4 className="font-semibold text-gray-800 mb-1">Bachelor's in Mathematical and Computer Sciences</h4>
   <p className="text-gray-600">Faculty of Sciences - Tétouan</p>
 </div>
+
+<div className="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
+  <div className="flex items-center mb-3">
+    <Calendar className="text-cyan-500 mr-2 group-hover:animate-pulse" size={18} />
+    <span className="text-cyan-600 font-semibold">2017 - 2020</span>
+  </div>
+  <h4 className="font-semibold text-gray-800 mb-1">Baccalaureate in Mathematical Sciences B</h4>
+  <p className="text-gray-600">Lycée Hassan II - Tétouan · French option</p>
+</div>
+
+<h3 className="text-2xl font-semibold text-gray-800">Certifications</h3>
 
 <div className="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
   <div className="flex items-center mb-3">
